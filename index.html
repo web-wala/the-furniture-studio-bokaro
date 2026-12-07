@@ -3,101 +3,129 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Furniture Studio — Sofa, Bed, Dining Table, Almirah & Chairs, Sector 1, Bokaro</title>
+<title>The Furniture Studio — Sofa, Bed, Dining Table, Almirah &amp; Chairs, Sector 1, Bokaro</title>
 <meta name="description" content="The Furniture Studio, Bokaro — sofa, bed, dining table, almirah, chairs. Sector 1, Bokaro Steel City. 99 Group of Companies. Price on Enquiry — cart + WhatsApp order.">
 <style>
-:root{--bg:#f2f7fb;--ink:#16283a;--muted:#5b7186;--line:#d5e2ee;--accent:#2563eb;--accent2:#1d4ed8;--headbg:#0f2a4a;--headtext:#e8f0fa;--radius:10px}
+:root{--tan:#d9ac7c;--tan2:#c99a67;--cream:#f7f0e3;--cream2:#fdf8ee;--ink:#3d2412;--brown:#6b3a1f;--brown2:#7a3f16;--muted:#8a6b4d;--line:#e4d3b8;--wa:#25d366;--radius:22px}
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Georgia,'Times New Roman',serif;background:var(--bg);color:var(--ink);line-height:1.55}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
 a{text-decoration:none;color:inherit}
 img{display:block;max-width:100%}
-.topbar{position:sticky;top:0;z-index:50;background:var(--headbg);color:var(--headtext);display:flex;align-items:center;justify-content:space-between;padding:12px 16px;box-shadow:0 2px 10px rgba(0,0,0,.15);gap:10px}
-.brand{font-size:20px;font-weight:800;letter-spacing:.3px}
-.brand small{display:block;font-family:'Segoe UI',system-ui,sans-serif;font-size:11px;font-weight:500;opacity:.8;letter-spacing:.5px}
+.topbar{position:sticky;top:0;z-index:50;background:rgba(247,240,227,.96);display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 18px;border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;color:var(--brown)}
+.logo .mark{width:38px;height:38px;border-radius:11px;background:var(--brown);color:var(--cream2);display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:900;letter-spacing:.5px}
+.logo small{display:block;font-size:11px;font-weight:600;color:var(--muted)}
+.topnav{display:none;gap:22px;font-size:14.5px;font-weight:600;color:var(--brown)}
+.topnav a:hover{text-decoration:underline}
+@media(min-width:820px){.topnav{display:flex}}
 .topbtns{display:flex;gap:8px;align-items:center}
-.wabtn{background:#25d366;color:#fff;padding:8px 14px;border-radius:var(--radius);font-weight:700;font-size:14px;white-space:nowrap}
-.cartbtn{position:relative;background:#fff;color:var(--ink);border:1px solid var(--line);padding:8px 14px;border-radius:var(--radius);font-weight:700;font-size:14px;cursor:pointer;white-space:nowrap}
-.cartcount{position:absolute;top:-8px;right:-8px;background:var(--accent);color:#fff;font-size:11px;font-weight:800;min-width:20px;height:20px;border-radius:10px;display:flex;align-items:center;justify-content:center;padding:0 5px}
-.hero{position:relative;color:#fff;overflow:hidden}
-.hero img.heroimg{width:100%;height:340px;object-fit:cover}
-.hero .overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.78));display:flex;flex-direction:column;justify-content:flex-end;padding:22px 18px}
-.hero h1{font-size:32px;line-height:1.15;margin:6px 0}
-.hero p.sub{font-size:15px;opacity:.95;max-width:560px}
-.pillrow{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
-.pill{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:5px 11px;border-radius:20px;font-size:13px;font-weight:600}
-.herobtns{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
-.btn{display:inline-block;padding:12px 20px;border-radius:var(--radius);font-weight:800;font-size:15px;text-align:center}
-.btn-wa{background:#25d366;color:#fff}
-.btn-light{background:#fff;color:var(--ink)}
-.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--accent)}
-.notice{background:#fff7ed;border-left:5px solid #f59e0b;color:#7c2d12;padding:12px 16px;margin:14px 16px;border-radius:8px;font-size:14px}
+.wabtn{background:var(--wa);color:#fff;padding:8px 14px;border-radius:999px;font-weight:700;font-size:14px;white-space:nowrap}
+.cartbtn{position:relative;background:var(--brown);color:var(--cream2);border:0;padding:9px 14px;border-radius:999px;font-weight:700;font-size:14px;cursor:pointer;white-space:nowrap}
+.cartcount{position:absolute;top:-8px;right:-8px;background:#c2410c;color:#fff;font-size:11px;font-weight:800;min-width:20px;height:20px;border-radius:10px;display:flex;align-items:center;justify-content:center;padding:0 5px}
+.hero{background:linear-gradient(180deg,#ddb183,#d3a173);text-align:center;padding:34px 16px 46px;overflow:hidden;position:relative}
+.hero .eyebrow{font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--brown)}
+.heroimgwrap{position:relative;max-width:640px;margin:18px auto 0}
+.heroimgwrap img{width:100%;height:340px;object-fit:cover;border-radius:220px 220px 26px 26px;box-shadow:0 18px 40px rgba(61,36,18,.28)}
+@media(min-width:820px){.heroimgwrap img{height:430px}}
+.wordmark{font-family:'Arial Rounded MT Bold','Helvetica Rounded',Arial,sans-serif;font-weight:900;font-size:clamp(64px,17vw,168px);line-height:.9;letter-spacing:-.04em;color:#fbf3e4;text-shadow:0 4px 0 rgba(107,58,31,.18);margin-top:-58px;position:relative;z-index:2;white-space:nowrap}
+.wordmark small{display:block;font-size:clamp(15px,3.4vw,24px);letter-spacing:.28em;text-transform:uppercase;font-weight:800;color:var(--brown);text-shadow:none;margin-top:6px}
+.hero .tagline{max-width:560px;margin:16px auto 0;font-size:16px;color:#5b3a1e;font-weight:600}
+.hero .realcap{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7a5a38;margin-top:10px;font-weight:700}
+.herobtns{display:flex;gap:10px;justify-content:center;margin-top:20px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:800;font-size:15px;text-align:center}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-brown{background:var(--brown);color:var(--cream2)}
+.btn-light{background:var(--cream2);color:var(--brown);border:2px solid var(--brown)}
+.notice{background:#fff7ed;border-left:5px solid #f59e0b;color:#7c2d12;padding:12px 16px;margin:16px auto 0;max-width:1060px;border-radius:8px;font-size:14px}
 .wrap{max-width:1060px;margin:0 auto;padding:0 16px 120px}
-.sec{margin-top:30px}
-.sec h2{font-size:24px;margin-bottom:4px}
-.sec p.lead{color:var(--muted);font-size:15px;margin-bottom:14px}
+.sec{margin-top:38px}
+.sec h2{font-family:'Arial Rounded MT Bold','Helvetica Rounded',Arial,sans-serif;font-size:clamp(26px,4.5vw,36px);font-weight:900;color:var(--brown);letter-spacing:-.01em;margin-bottom:4px}
+.sec p.lead{color:var(--muted);font-size:15px;margin-bottom:16px}
+.trust{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:26px}
+@media(min-width:760px){.trust{grid-template-columns:repeat(4,1fr)}}
+.trust .t{background:var(--cream2);border:1px solid var(--line);border-radius:var(--radius);padding:16px;text-align:center}
+.trust .t b{display:block;font-size:15px;margin-bottom:4px;color:var(--brown)}
+.trust .t span{font-size:13px;color:var(--muted)}
+.catgrid{display:grid;grid-template-columns:1fr;gap:18px}
+@media(min-width:640px){.catgrid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.catgrid{grid-template-columns:repeat(3,1fr)}}
+.catcard{position:relative}
+.catcard img{width:100%;height:250px;object-fit:cover;border-radius:var(--radius)}
+.catcard .row{display:flex;align-items:center;justify-content:space-between;margin-top:10px;padding:0 2px}
+.catcard .row b{font-size:17px;color:var(--brown)}
+.shop-pill{background:var(--brown);color:var(--cream2);padding:7px 16px;border-radius:999px;font-size:13.5px;font-weight:700;white-space:nowrap}
+.sampletag{position:absolute;top:10px;left:10px;background:rgba(0,0,0,.65);color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px}
+.sampletag.realtag{background:rgba(21,128,61,.88)}
+.feature{background:var(--cream2);border:1px solid var(--line);border-radius:26px;overflow:hidden;display:grid;grid-template-columns:1fr}
+@media(min-width:820px){.feature{grid-template-columns:1.05fr 1fr}}
+.feature .fbody{padding:26px 24px}
+.feature .fnum{font-family:'Arial Rounded MT Bold','Helvetica Rounded',Arial,sans-serif;font-size:88px;font-weight:900;color:#ead9bd;line-height:.8;text-align:right}
+.feature h3{font-family:'Arial Rounded MT Bold','Helvetica Rounded',Arial,sans-serif;font-size:30px;font-weight:900;color:var(--brown);margin-top:2px}
+.feature .fsub{font-size:14px;color:var(--muted);margin:2px 0 14px}
+.feature .price{font-size:22px;font-weight:800;color:var(--brown2)}
+.feature .price small{display:block;font-size:12px;color:#b45309;font-weight:600}
+.feature .fbtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.feature .fimg{position:relative;min-height:280px}
+.feature .fimg img{width:100%;height:100%;min-height:280px;object-fit:cover}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.strip figure{margin:0}
+.strip img{width:100%;height:110px;object-fit:cover;border-radius:14px}
+.strip figcaption{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:center;padding:6px 2px 0}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
-.chip{border:1.5px solid var(--line);background:#fff;padding:8px 15px;border-radius:30px;font-size:14px;font-weight:700;cursor:pointer}
-.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.chip{border:1.5px solid var(--line);background:var(--cream2);padding:8px 15px;border-radius:30px;font-size:14px;font-weight:700;cursor:pointer;color:var(--brown)}
+.chip.on{background:var(--brown);border-color:var(--brown);color:var(--cream2)}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 @media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr)}}
-@media(min-width:1000px){.grid{grid-template-columns:repeat(4,1fr)}}
-.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.card{background:var(--cream2);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
 .card .imgwrap{position:relative}
 .card img{width:100%;height:170px;object-fit:cover}
-.sampletag{position:absolute;top:8px;left:8px;background:rgba(0,0,0,.65);color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px}
-.sampletag.realtag{background:rgba(21,128,61,.85)}
 .card .body{padding:12px;display:flex;flex-direction:column;flex:1}
-.card h3{font-size:15px;line-height:1.3}
-.card .spec{font-size:12.5px;color:var(--muted);margin:4px 0 8px}
-.price{font-size:18px;font-weight:800;color:var(--accent2)}
+.card h3{font-size:15px;line-height:1.3;color:var(--brown)}
+.price{font-size:18px;font-weight:800;color:var(--brown2);margin:6px 0 10px}
 .price small{display:block;font-size:11px;color:#b45309;font-weight:600}
-.addbtn{margin-top:auto;background:var(--accent);color:#fff;border:0;padding:10px;border-radius:10px;font-weight:800;font-size:14px;cursor:pointer;width:100%}
+.addbtn{margin-top:auto;background:var(--brown);color:var(--cream2);border:0;padding:10px;border-radius:999px;font-weight:800;font-size:14px;cursor:pointer;width:100%}
 .addbtn.incart{background:#16a34a}
 .qtyrow{display:none;margin-top:8px;align-items:center;justify-content:space-between}
 .qtyrow.show{display:flex}
 .qtyrow button{width:34px;height:34px;border-radius:8px;border:1.5px solid var(--line);background:#fff;font-size:18px;font-weight:800;cursor:pointer}
 .qtyrow span{font-weight:800;font-size:16px}
-.trust{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-@media(min-width:760px){.trust{grid-template-columns:repeat(4,1fr)}}
-.trust .t{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px;text-align:center}
-.trust .t b{display:block;font-size:15px;margin-bottom:4px}
-.trust .t span{font-size:13px;color:var(--muted)}
 .services{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
 @media(min-width:760px){.services{grid-template-columns:repeat(3,1fr)}}
-.services .t{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px}
-.services .t b{display:block;font-size:15px;margin-bottom:4px}
+.services .t{background:var(--cream2);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.services .t b{display:block;font-size:15px;margin-bottom:4px;color:var(--brown)}
 .services .t span{font-size:13px;color:var(--muted)}
 .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.gal figure{margin:0}
-.gal img{width:100%;height:230px;object-fit:cover;border-radius:14px;display:block}
-.gal figcaption{font-family:'Segoe UI',system-ui,sans-serif;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:center;padding:9px 4px 0}
+.gal figure{margin:0;position:relative}
+.gal img{width:100%;height:230px;object-fit:cover;border-radius:var(--radius)}
+.gal figcaption{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:center;padding:9px 4px 0}
 .note{font-size:13px;color:var(--muted);text-align:center;margin-top:18px}
-.contact-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin-top:16px}
+.contact-box{background:var(--cream2);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin-top:16px}
 .contact-box p{margin:6px 0;font-size:15px}
 .call-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
-.hours{width:100%;border-collapse:collapse;background:#fff}
+.hours{width:100%;border-collapse:collapse;background:var(--cream2)}
 .hours td{padding:9px 6px;border-bottom:1px solid var(--line);font-size:16px}
-.hours tr.today td{font-weight:bold;background:#e3edf8}
+.hours tr.today td{font-weight:bold;background:#f3e6cf}
 .open-pill{display:inline-block;padding:7px 18px;border-radius:30px;font-weight:bold;font-size:15px;margin-bottom:14px}
 .open-pill.open{background:#e2f3e2;color:#1d6b1d}
 .open-pill.closed{background:#fbe7e7;color:#9b1c1c}
-form.enq{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px}
-form.enq label{display:block;font-weight:700;font-size:14px;margin:10px 0 4px}
-form.enq input,form.enq select,form.enq textarea{width:100%;padding:11px;border:1.5px solid var(--line);border-radius:10px;font-size:15px;font-family:inherit}
-form.enq button{margin-top:14px;background:var(--accent);color:#fff;border:0;padding:13px 22px;border-radius:10px;font-weight:800;font-size:15px;cursor:pointer;width:100%}
-footer{background:var(--headbg);color:#cbd5e1;text-align:center;padding:22px 16px 130px;font-size:13.5px;line-height:1.7}
+form.enq{background:var(--cream2);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+form.enq label{display:block;font-weight:700;font-size:14px;margin:10px 0 4px;color:var(--brown)}
+form.enq input,form.enq select,form.enq textarea{width:100%;padding:11px;border:1.5px solid var(--line);border-radius:12px;font-size:15px;font-family:inherit;background:#fff}
+form.enq button{margin-top:14px;background:var(--wa);color:#fff;border:0;padding:13px 22px;border-radius:999px;font-weight:800;font-size:15px;cursor:pointer;width:100%}
+footer{background:var(--brown);color:#e8d9c2;text-align:center;padding:22px 16px 130px;font-size:13.5px;line-height:1.7}
 footer b{color:#fff}
-footer a{color:#93c5fd}
-.cartbar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:2px solid var(--accent);box-shadow:0 -4px 18px rgba(0,0,0,.18);padding:12px 16px;display:none;justify-content:space-between;align-items:center;gap:10px}
+footer a{color:#ffd9a8}
+.cartbar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:2px solid var(--brown);box-shadow:0 -4px 18px rgba(0,0,0,.18);padding:12px 16px;display:none;justify-content:space-between;align-items:center;gap:10px}
 .cartbar.show{display:flex}
-.cartbar .tot{font-weight:800;font-size:17px}
+.cartbar .tot{font-weight:800;font-size:17px;color:var(--brown)}
 .cartbar .tot small{display:block;font-size:12px;color:var(--muted);font-weight:600}
-.viewcart{background:var(--accent);color:#fff;border:0;padding:12px 20px;border-radius:10px;font-weight:800;font-size:15px;cursor:pointer}
+.viewcart{background:var(--brown);color:var(--cream2);border:0;padding:12px 20px;border-radius:999px;font-weight:800;font-size:15px;cursor:pointer}
 .drawer{position:fixed;inset:0;z-index:70;display:none}
 .drawer.show{display:block}
 .drawer .scrim{position:absolute;inset:0;background:rgba(0,0,0,.55)}
 .drawer .panel{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:18px 18px 0 0;max-height:82vh;overflow:auto;padding:20px 16px 26px}
-.drawer h2{font-size:20px;margin-bottom:4px}
+.drawer h2{font-size:20px;margin-bottom:4px;color:var(--brown)}
 .citem{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}
 .citem img{width:64px;height:64px;object-fit:cover;border-radius:8px}
 .citem .ci{flex:1}
@@ -106,42 +134,110 @@ footer a{color:#93c5fd}
 .citem .cq{display:flex;align-items:center;gap:8px}
 .citem .cq button{width:30px;height:30px;border-radius:8px;border:1.5px solid var(--line);background:#fff;font-weight:800;cursor:pointer}
 .citem .rm{background:none;border:0;color:#dc2626;font-size:13px;font-weight:700;cursor:pointer}
-.dtotal{display:flex;justify-content:space-between;font-size:18px;font-weight:800;padding:14px 0}
+.dtotal{display:flex;justify-content:space-between;font-size:18px;font-weight:800;padding:14px 0;color:var(--brown)}
 .dnote{font-size:13px;color:var(--muted);margin-bottom:10px}
-.orderbtn{background:#25d366;color:#fff;border:0;width:100%;padding:15px;border-radius:12px;font-weight:800;font-size:16px;cursor:pointer}
+.orderbtn{background:var(--wa);color:#fff;border:0;width:100%;padding:15px;border-radius:12px;font-weight:800;font-size:16px;cursor:pointer}
 .closebtn{background:#f1f5f9;border:0;width:100%;padding:11px;border-radius:10px;font-weight:700;margin-top:8px;cursor:pointer}
-.fab{position:fixed;right:16px;bottom:84px;z-index:65;background:#25d366;color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:800;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.fab{position:fixed;right:16px;bottom:84px;z-index:65;background:var(--wa);color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:800;box-shadow:0 4px 14px rgba(0,0,0,.3)}
 .toast{position:fixed;bottom:90px;left:50%;transform:translateX(-50%) translateY(20px);background:#111827;color:#fff;padding:12px 20px;border-radius:999px;font-size:14px;z-index:80;opacity:0;transition:.3s;pointer-events:none;max-width:92vw;text-align:center}
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 </style>
 </head>
 <body>
 <header class="topbar">
-  <div class="brand">The Furniture Studio<small>Sector 1, Bokaro Steel City — A 99 Enterprise</small></div>
+  <a class="logo" href="#top"><span class="mark">TFS</span><span>The Furniture Studio<small>Sector 1, Bokaro Steel City — A 99 Enterprise</small></span></a>
+  <nav class="topnav">
+    <a href="#collection">Collection</a>
+    <a href="#services">Categories</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#visit">Visit Us</a>
+    <a href="#enquiry">Enquiry</a>
+  </nav>
   <div class="topbtns">
     <a class="wabtn" href="https://wa.me/917488207435?text=Namaste%2C%20mujhe%20The%20Furniture%20Studio%20se%20order%20karna%20hai." target="_blank" rel="noopener">WhatsApp</a>
     <button class="cartbtn" onclick="openDrawer()">&#128722; Cart <span class="cartcount" id="cartCount">0</span></button>
   </div>
 </header>
 
-<section class="hero">
-  <img class="heroimg" data-img="hero" src="" alt="The Furniture Studio storefront — real photo">
-  <div class="overlay">
-    <div class="pillrow"><span class="pill">Furniture • 99 Group of Companies</span><span class="pill">Sofa • Bed • Dining</span><span class="pill">Sector 1, Bokaro Steel City</span></div>
-    <h1>Ghar ka furniture,<br>ek hi jagah.</h1>
-    <p class="sub">The Furniture Studio — Sector 1, Bokaro Steel City mein. 99 Group of Companies ka part — sofa, bed, dining table, almirah aur chairs. Pasand karein, cart mein daalein, WhatsApp par order karein.</p>
-    <div class="herobtns">
-      <a class="btn btn-wa" href="https://wa.me/917488207435?text=Namaste%2C%20mujhe%20The%20Furniture%20Studio%20se%20order%20karna%20hai.">WhatsApp par Order Karein</a>
-      <a class="btn btn-light" href="#shop">Products Dekhein &darr;</a>
-    </div>
+<section class="hero" id="top">
+  <p class="eyebrow">The Furniture Studio &middot; A 99 Enterprise</p>
+  <div class="heroimgwrap">
+    <img data-img="hero" src="" alt="The Furniture Studio storefront — real photo">
+  </div>
+  <h1 class="wordmark">furniture<small>the furniture studio</small></h1>
+  <p class="tagline">Sofa, bed, dining table, almirah aur chairs — ghar ka furniture, sab kuch ek hi dukaan mein. Sector 1, Bokaro Steel City.</p>
+  <p class="realcap">Storefront — real photo</p>
+  <div class="herobtns">
+    <a class="btn btn-wa" href="https://wa.me/917488207435?text=Namaste%2C%20mujhe%20The%20Furniture%20Studio%20se%20order%20karna%20hai.">WhatsApp par Order Karein</a>
+    <a class="btn btn-light" href="#collection">Browse Collection &darr;</a>
   </div>
 </section>
 
-<div class="notice">⚠️ <b>Demo website:</b> Is site par dikh rahi product photos <b>SAMPLE</b> hain — asli products aur sahi rate WhatsApp par message karke confirm karein. Storefront ki photo dukaan ki asli photo hai. Ye demo Web Wala ne The Furniture Studio ke liye banayi hai.</div>
+<div class="notice">&#9888;&#65039; <b>Demo website:</b> Is site par dikh rahi product photos <b>SAMPLE</b> hain — asli products aur sahi rate WhatsApp par message karke confirm karein. Storefront ki photo dukaan ki asli photo hai. Ye demo Web Wala ne The Furniture Studio ke liye banayi hai.</div>
 
 <div class="wrap">
+  <div class="trust">
+    <div class="t"><b>Furniture Store</b><span>Sofa &bull; Bed &bull; Dining</span></div>
+    <div class="t"><b>A 99 Enterprise</b><span>99 Group of Companies</span></div>
+    <div class="t"><b>Open Daily</b><span>9:00 AM &ndash; 8:00 PM</span></div>
+    <div class="t"><b>Cart + WhatsApp Order</b><span>Price on Enquiry</span></div>
+  </div>
+
+  <section class="sec" id="collection">
+    <h2>Meet our collection</h2>
+    <p class="lead">Ghar ke har kone ke liye furniture — category chunein, WhatsApp par poochhein.</p>
+    <div class="catgrid">
+      <div class="catcard">
+        <img data-img="sofa" src="" alt="Sofas — sample photo" loading="lazy"><span class="sampletag">Sample photo</span>
+        <div class="row"><b>Sofas</b><a class="shop-pill" href="https://wa.me/917488207435?text=Namaste%2C%20mujhe%20The%20Furniture%20Studio%20se%20Sofas%20ke%20baare%20mein%20jaanna%20hai." target="_blank" rel="noopener">Shop &rarr;</a></div>
+      </div>
+      <div class="catcard">
+        <img data-img="bed" src="" alt="Beds — sample photo" loading="lazy"><span class="sampletag">Sample photo</span>
+        <div class="row"><b>Beds</b><a class="shop-pill" href="https://wa.me/917488207435?text=Namaste%2C%20mujhe%20The%20Furniture%20Studio%20se%20Beds%20ke%20baare%20mein%20jaanna%20hai." target="_blank" rel="noopener">Shop &rarr;</a></div>
+      </div>
+      <div class="catcard">
+        <img data-img="dining" src="" alt="Dining Tables — sample photo" loading="lazy"><span class="sampletag">Sample photo</span>
+        <div class="row"><b>Dining Tables</b><a class="shop-pill" href="https://wa.me/917488207435?text=Namaste%2C%20mujhe%20The%20Furniture%20Studio%20se%20Dining%20Tables%20ke%20baare%20mein%20jaanna%20hai." target="_blank" rel="noopener">Shop &rarr;</a></div>
+      </div>
+      <div class="catcard">
+        <img data-img="almirah" src="" alt="Almirahs — sample photo" loading="lazy"><span class="sampletag">Sample photo</span>
+        <div class="row"><b>Almirahs</b><a class="shop-pill" href="https://wa.me/917488207435?text=Namaste%2C%20mujhe%20The%20Furniture%20Studio%20se%20Almirahs%20ke%20baare%20mein%20jaanna%20hai." target="_blank" rel="noopener">Shop &rarr;</a></div>
+      </div>
+      <div class="catcard">
+        <img data-img="dressing" src="" alt="Chairs — sample photo" loading="lazy"><span class="sampletag">Sample photo</span>
+        <div class="row"><b>Chairs</b><a class="shop-pill" href="https://wa.me/917488207435?text=Namaste%2C%20mujhe%20The%20Furniture%20Studio%20se%20Chairs%20ke%20baare%20mein%20jaanna%20hai." target="_blank" rel="noopener">Shop &rarr;</a></div>
+      </div>
+    </div>
+    <p class="note">* Category photos sample hain — asli product aur rate WhatsApp par confirm karein.</p>
+  </section>
+
+  <section class="sec" id="featured">
+    <h2>Featured pick</h2>
+    <p class="lead">Is baar ki pasand — cart mein daalein ya seedha WhatsApp par poochhein.</p>
+    <div class="feature">
+      <div class="fbody">
+        <div class="fnum">01</div>
+        <h3>Sofa Set</h3>
+        <p class="fsub">Living room ke liye &mdash; Sofas collection se</p>
+        <div class="price">Price on Enquiry<small>Actual rate WhatsApp par confirm karein</small></div>
+        <div class="fbtns">
+          <button class="btn btn-brown" onclick="addToCart(1)">Add to Cart</button>
+          <a class="btn btn-wa" href="https://wa.me/917488207435?text=Namaste%2C%20mujhe%20The%20Furniture%20Studio%20se%20Sofa%20Set%20ke%20baare%20mein%20jaanna%20hai." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+        </div>
+      </div>
+      <div class="fimg">
+        <img data-img="sofa" src="" alt="Sofa Set — sample photo" loading="lazy"><span class="sampletag">Sample photo</span>
+      </div>
+    </div>
+    <div class="strip">
+      <figure><img data-img="bed2" src="" alt="Bed — sample photo" loading="lazy"><figcaption>Bed &mdash; sample photo</figcaption></figure>
+      <figure><img data-img="dining2" src="" alt="Dining Table — sample photo" loading="lazy"><figcaption>Dining Table &mdash; sample photo</figcaption></figure>
+      <figure><img data-img="centre" src="" alt="Centre Table — sample photo" loading="lazy"><figcaption>Centre Table &mdash; sample photo</figcaption></figure>
+    </div>
+  </section>
+
   <section class="sec" id="shop">
-    <h2>🛋️ Furniture Collection — Order Karein</h2>
+    <h2>Furniture Collection &mdash; Order Karein</h2>
     <p class="lead">Pasand aaya product cart mein daalein, phir <b>Order on WhatsApp</b> dabayein — aapka order WhatsApp par chala jayega. Har product ka rate <b>Price on Enquiry</b> hai.</p>
     <div class="chips" id="chips"></div>
     <div class="grid" id="grid"></div>
@@ -149,22 +245,17 @@ footer a{color:#93c5fd}
   </section>
 
   <section class="sec" id="services">
-    <h2>🪑 Hamari Categories</h2>
+    <h2>Hamari Categories</h2>
     <p class="lead">Furniture — ghar ke har kone ke liye.</p>
-    <div class="services"><div class="t"><b>Sofa & Seating</b><span>Sofa sets aur chairs — living room ke liye</span></div><div class="t"><b>Beds & Storage</b><span>Bed, almirah aur storage — bedroom ke liye</span></div><div class="t"><b>Dining Sets</b><span>Dining table sets — family meals ke liye</span></div><div class="t"><b>Tables & Chairs</b><span>Study table, centre table, dressing table aur chairs</span></div><div class="t"><b>99 Group of Companies</b><span>The Furniture Studio — A 99 Enterprise</span></div><div class="t"><b>WhatsApp Order</b><span>Pasand karein, cart mein daalein, WhatsApp par order karein</span></div></div>
-  </section>
-
-  <section class="sec">
-    <h2>&#11088; Kyun The Furniture Studio?</h2>
-    <p class="lead">Sector 1, Bokaro Steel City par — furniture, ek hi dukaan mein.</p>
-    <div class="trust"><div class="t"><b>Furniture Store</b><span>Sofa • Bed • Dining</span></div><div class="t"><b>A 99 Enterprise</b><span>99 Group of Companies</span></div><div class="t"><b>Daily 9 AM – 8 PM</b><span>Sector 1, Bokaro</span></div><div class="t"><b>Cart + WhatsApp Order</b><span>Seedha dukaan se baat</span></div></div>
+    <div class="services"><div class="t"><b>Sofa &amp; Seating</b><span>Sofa sets aur chairs — living room ke liye</span></div><div class="t"><b>Beds &amp; Storage</b><span>Bed, almirah aur storage — bedroom ke liye</span></div><div class="t"><b>Dining Sets</b><span>Dining table sets — family meals ke liye</span></div><div class="t"><b>Tables &amp; Chairs</b><span>Centre table, dressing table aur chairs</span></div><div class="t"><b>99 Group of Companies</b><span>The Furniture Studio — A 99 Enterprise</span></div><div class="t"><b>WhatsApp Order</b><span>Pasand karein, cart mein daalein, WhatsApp par order karein</span></div></div>
   </section>
 
   <section class="sec" id="gallery">
     <h2>Gallery</h2>
     <p class="lead">Dukaan ki jhalak — storefront aur furniture.</p>
-    <div class="gal">    <figure><img data-img="real1" src="" alt="Storefront — real photo" loading="lazy"><figcaption>Storefront — real photo</figcaption></figure>
-    <figure><img data-img="real2" src="" alt="Storefront — real photo" loading="lazy"><figcaption>Storefront — real photo</figcaption></figure>
+    <div class="gal">
+    <figure><img data-img="real1" src="" alt="Storefront — real photo" loading="lazy"><span class="sampletag realtag" style="top:10px;left:10px">Real photo</span><figcaption>Storefront — real photo</figcaption></figure>
+    <figure><img data-img="real2" src="" alt="Storefront — real photo" loading="lazy"><span class="sampletag realtag" style="top:10px;left:10px">Real photo</span><figcaption>Storefront — real photo</figcaption></figure>
     <figure><img data-img="sofa" src="" alt="Sofa set — sample photo" loading="lazy"><figcaption>Sofa set — sample photo</figcaption></figure>
     <figure><img data-img="bed" src="" alt="Bed — sample photo" loading="lazy"><figcaption>Bed — sample photo</figcaption></figure>
     <figure><img data-img="dining" src="" alt="Dining set — sample photo" loading="lazy"><figcaption>Dining set — sample photo</figcaption></figure>
@@ -182,9 +273,9 @@ footer a{color:#93c5fd}
       <p><b>Phone:</b> <a href="tel:+917488207435">+91 74882 07435</a></p>
       <p><b>Hours:</b> Daily 9:00 AM – 8:00 PM</p>
       <div class="call-row">
-        <a class="btn" href="tel:+917488207435">Call Now</a>
-        <a class="btn ghost" href="https://wa.me/917488207435?text=Namaste%2C%20mujhe%20The%20Furniture%20Studio%20se%20order%20karna%20hai.">WhatsApp Us</a>
-        <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=The%20Furniture%20Studio%2C%20Sector%201%2C%20Bokaro%20Steel%20City%20827001" target="_blank" rel="noopener">Get Directions &rarr;</a>
+        <a class="btn btn-brown" href="tel:+917488207435">Call Now</a>
+        <a class="btn btn-wa" href="https://wa.me/917488207435?text=Namaste%2C%20mujhe%20The%20Furniture%20Studio%20se%20order%20karna%20hai.">WhatsApp Us</a>
+        <a class="btn btn-light" href="https://www.google.com/maps/search/?api=1&amp;query=The%20Furniture%20Studio%2C%20Sector%201%2C%20Bokaro%20Steel%20City%20827001" target="_blank" rel="noopener">Get Directions &rarr;</a>
       </div>
     </div>
   </section>
@@ -198,7 +289,7 @@ footer a{color:#93c5fd}
       <label for="f-phone">Phone Number</label>
       <input id="f-phone" type="tel" placeholder="e.g. 98765 43210" required>
       <label for="f-interest">Kis baare mein?</label>
-      <select id="f-interest"><option>Sofas</option><option>Beds</option><option>Dining Sets</option><option>Almirahs & Storage</option><option>Tables & Chairs</option><option>General enquiry</option></select>
+      <select id="f-interest"><option>Sofas</option><option>Beds</option><option>Dining Tables</option><option>Almirahs</option><option>Chairs</option><option>General enquiry</option></select>
       <label for="f-msg">Message</label>
       <textarea id="f-msg" rows="3" placeholder="e.g. Aaj ka rate kya hai?" required></textarea>
       <button type="submit">WhatsApp par Enquiry Bhejein</button>
@@ -227,7 +318,6 @@ footer a{color:#93c5fd}
     <p class="dnote">Order WhatsApp par jayega — dukaan se rate confirm hoga.</p>
     <div id="cartItems"></div>
     <div class="dtotal"><span>Items</span><span id="cartTotal">0</span></div>
-    
     <label style="font-weight:700;font-size:14px">Aapka Naam</label>
     <input id="custName" type="text" placeholder="Apna naam likhein" style="width:100%;padding:11px;border:1.5px solid var(--line);border-radius:10px;font-size:15px;margin:6px 0 12px">
     <button class="orderbtn" onclick="orderWhatsApp()">Order on WhatsApp</button>
@@ -269,8 +359,14 @@ renderHours();
 
 <script>
 var WA='917488207435';
-var TABLE_ORDER=false;
-var PRODUCTS=[{"id": 1, "name": "3-Seater Sofa Set", "cat": "Sofas", "spec": "3-seater | Cushioned | Living Room", "img": "sofa", "sample": true}, {"id": 2, "name": "Queen Size Wooden Bed", "cat": "Beds", "spec": "Queen Size | Solid Wood | Storage", "img": "bed", "sample": true}, {"id": 3, "name": "King Size Wooden Bed", "cat": "Beds", "spec": "King Size | Solid Wood | Premium Polish", "img": "bed2", "sample": true}, {"id": 4, "name": "6-Seater Dining Table Set", "cat": "Dining Sets", "spec": "6 Chairs | Solid Wood Top | Polished", "img": "dining", "sample": true}, {"id": 5, "name": "4-Seater Dining Table", "cat": "Dining Sets", "spec": "4 Chairs | Compact | Home Use", "img": "dining2", "sample": true}, {"id": 6, "name": "Double Door Wooden Almirah", "cat": "Almirahs & Storage", "spec": "Double Door | Mirror | Lockable", "img": "almirah", "sample": true}, {"id": 7, "name": "Wooden Dressing Table", "cat": "Tables & Chairs", "spec": "Mirror + Drawers | Stool Included", "img": "dressing", "sample": true}, {"id": 8, "name": "Wooden Centre Table", "cat": "Tables & Chairs", "spec": "Living Room | Wooden Top", "img": "centre", "sample": true}];
+var PRODUCTS=[
+  {"id": 1, "name": "Sofa Set", "cat": "Sofas", "img": "sofa", "sample": true},
+  {"id": 2, "name": "Bed", "cat": "Beds", "img": "bed", "sample": true},
+  {"id": 3, "name": "Dining Table Set", "cat": "Dining Tables", "img": "dining", "sample": true},
+  {"id": 4, "name": "Almirah", "cat": "Almirahs", "img": "almirah", "sample": true},
+  {"id": 5, "name": "Dressing Table", "cat": "Tables & Chairs", "img": "dressing", "sample": true},
+  {"id": 6, "name": "Centre Table", "cat": "Tables & Chairs", "img": "centre", "sample": true}
+];
 var cart={};
 var activeCat='All';
 function cats(){var s=['All'];PRODUCTS.forEach(function(p){if(s.indexOf(p.cat)<0)s.push(p.cat)});return s;}
@@ -281,7 +377,7 @@ function renderGrid(){
   document.getElementById('grid').innerHTML=list.map(function(p){
     var q=cart[p.id]||0;
     var tag=p.sample?'<span class="sampletag">Sample photo</span>':'<span class="sampletag realtag">Real photo</span>';
-    return '<div class="card"><div class="imgwrap"><img src="'+IMGS[p.img]+'" alt="'+p.name+'" loading="lazy">'+tag+'</div><div class="body"><h3>'+p.name+'</h3><div class="spec">'+p.spec+'</div><div class="price">Price on Enquiry<small>Actual rate WhatsApp par confirm karein</small></div>'+(q===0?'<button class="addbtn" onclick="addToCart('+p.id+')">Add to Cart</button>':'<button class="addbtn incart" onclick="openDrawer()">&#10003; Cart mein hai &mdash; Dekhein</button>')+'<div class="qtyrow'+(q>0?' show':'')+'"><button onclick="chgQty('+p.id+',-1)">&minus;</button><span>'+q+' in cart</span><button onclick="chgQty('+p.id+',1)">+</button></div></div></div>';
+    return '<div class="card"><div class="imgwrap"><img src="'+IMGS[p.img]+'" alt="'+p.name+'" loading="lazy">'+tag+'</div><div class="body"><h3>'+p.name+'</h3><div class="price">Price on Enquiry<small>Actual rate WhatsApp par confirm karein</small></div>'+(q===0?'<button class="addbtn" onclick="addToCart('+p.id+')">Add to Cart</button>':'<button class="addbtn incart" onclick="openDrawer()">&#10003; Cart mein hai &mdash; Dekhein</button>')+'<div class="qtyrow'+(q>0?' show':'')+'"><button onclick="chgQty('+p.id+',-1)">&minus;</button><span>'+q+' in cart</span><button onclick="chgQty('+p.id+',1)">+</button></div></div></div>';
   }).join('');
 }
 function addToCart(id){cart[id]=(cart[id]||0)+1;syncCart();showToast('Cart mein add ho gaya \u2713');}
@@ -303,7 +399,6 @@ function orderText(){
   var lines=['Namaste! Main The Furniture Studio ki website se order karna chahta/chahti hoon.','','Order:'];
   for(var id in cart){var p=PRODUCTS.find(function(x){return x.id==id});lines.push('\u2022 '+cart[id]+' x '+p.name+' — Price on Enquiry');}
   lines.push('','Total items: '+n);
-  if(TABLE_ORDER){var ot=document.getElementById('orderType');if(ot)lines.push('Order type: '+ot.value);}
   lines.push('','Naam: '+name);
   lines.push('Note: Rate Price on Enquiry hai — sahi rate WhatsApp par confirm karein.');
   return lines.join('\n');
